@@ -778,7 +778,12 @@ main > .c-pageheader:first-child { padding-top: calc(var(--nav-height) + var(--s
   line-height: 1.5;
   opacity: 1;
 }
-.c-mv__card .c-btn { margin-top: var(--space-sm); }
+.c-mv__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
 
 /* ── Project highlight (band over a background image) ── */
 .c-highlight { max-width: 640px; }
